@@ -1,0 +1,9 @@
+#pragma once
+
+#include <guiddef.h>
+
+// {8F3A2B1C-4D5E-6F70-8192-A3B4C5D6E7F8}
+DEFINE_GUID(
+    CLSID_SymlinkContextMenu,
+    0x8f3a2b1c, 0x4d5e, 0x6f70,
+    0x81, 0x92, 0xa3, 0xb4, 0xc5, 0xd6, 0xe7, 0xf8);
